@@ -33,22 +33,6 @@ _Exploratory:_ Machine Learning • Genomic Data Analysis
 
 ---
 
-## 📊 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=StarlightAbove&layout=compact&theme=radical&hide=html,c%23,css)
-
-![Overall Stats](https://github-readme-stats.vercel.app/api?username=StarlightAbove&count_private=true&show_icons=true&hide=contribs)
-
----
-
-## 🎲 Fun Facts
-
-- I've been an avid D&D player for 5 years. Currently working to create a group to play Waterdeep.
-- My favorite video games are Baldur's Gate 3 and Cyberpunk 2077
-- **Literature recommendation:** *The Egg* by Andy Weir. A short story everyone should read, it is a masterpiece in solipsism.
-
----
-
 ## 📫 Let's Connect
 
 **Email:** [eliza.kishan@mail.mcgill.ca](mailto:eliza.kishan@mail.mcgill.ca)
